@@ -37,5 +37,3 @@ Cybersecurity • Infrastructure • CTFs
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJH0L0JQqywGqqYjtww3kRnjLKuk4a5Lk1Ww&s" width="52" height="40" alt="Matrix" />
  </a>
 </div>
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=JakobKjellberg02)](https://git.io/streak-stats)
