@@ -13,7 +13,7 @@
 </pre>
 <div align="center">
 🇩🇰 MSc Computer Science & Engineering student at DTU 🇩🇰   <br>
-Cybersecurity • Infrastructure • CTFs
+Defensive Security (Blue Team) • Post-Quantum Cryptography (PQC) aka Post-AI Cryptography • Lead Logic & Automation Engineer in Factorio
 </div>
 
 
