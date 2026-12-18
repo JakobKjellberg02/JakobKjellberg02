@@ -1,19 +1,7 @@
-<div align="center">
-<h1> Hi, I am Jakob Zornig Kjellberg 👋 </h1>
-</div>  
-<pre>
-                    _       _         _     _  ___      _ _ _                     ___ ___  
-                   | |     | |       | |   | |/ (_)    | | | |                   / _ \__ \ 
-                   | | __ _| | _____ | |__ | ' / _  ___| | | |__   ___ _ __ __ _| | | | ) |
-               _   | |/ _` | |/ / _ \| '_ \|  < | |/ _ \ | | '_ \ / _ \ '__/ _` | | | |/ / 
-              | |__| | (_| |   < (_) | |_) | . \| |  __/ | | |_) |  __/ | | (_| | |_| / /_ 
-               \____/ \__,_|_|\_\___/|_.__/|_|\_\ |\___|_|_|_.__/ \___|_|  \__, |\___/____|
-                                              _/ |                         __/ |          
-                                             |__/                         |___/               
-</pre>
+![Header](./github-header-banner.png)
 <div align="center">
 🇩🇰 MSc Computer Science & Engineering student at DTU 🇩🇰   <br>
-Defensive Security (Blue Team) • Post-Quantum Cryptography (PQC) aka Post-AI Cryptography • Lead Logic & Automation Engineer in Factorio
+Defensive Security (Blue Team) • Post-Quantum Cryptography (PQC) aka Post-AI Cryptography (PAIQ) • Lead Logic & Automation Engineer in Factorio
 </div>
 
 
