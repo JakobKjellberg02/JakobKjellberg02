@@ -23,12 +23,15 @@ Defensive Security (Blue Team) • Post-Quantum Cryptography (PQC) aka Post-AI C
 ---
 
 <div align="center">
-  <h3>📚 Transcripts & Certificates 📚</h3>
+  <h3>📚 Transcripts, Certificates and Accomplishments 📚</h3>
 </div>
 
 <div align="center">
   <a href="https://github.com/JakobKjellberg02/JakobKjellberg02/blob/main/HTB%20Academy%20Student%20Transcript.pdf">
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhs6oJRGZG2suzcDhW-iLWdYaMwJw3rllNyQ&s" width="40" height="40" alt="Hack The Box Transcript" />
+  </a>
+    <a href="https://factorioprints.com/user/xNcBSNuPCshPGMZK8alfnID3pYA2">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhs6oJRGZG2suzcDhW-iLWdYaMwJw3rllNyQ&s" width="40" height="40" alt="Factorio Blueprints" />
   </a>
 </div>
 
