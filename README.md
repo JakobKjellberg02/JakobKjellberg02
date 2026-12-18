@@ -4,7 +4,7 @@
 
 🇩🇰 MSc Computer Science & Engineering student at DTU 🇩🇰
 
-Defensive Security (Blue Team) • Post-Quantum Cryptography (PQC) aka Post-AI Cryptography (PAIQ) • Lead Logic & Automation Engineer in Factorio
+Defensive Security (Blue Team) • Post-Quantum Cryptography (PQC) aka Post-AI Cryptography (PAIC) • Lead Logic & Automation Engineer in Factorio
 
 </div>
 
