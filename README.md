@@ -5,15 +5,19 @@ Defensive Security (Blue Team) • Post-Quantum Cryptography (PQC) aka Post-AI C
 </div>
 
 
-
-### 🛠️ Programming, Scripting and Tools 🛠️
+<div align="center">
+### 🛠️ Programming, Scripting & Tools 🛠️
+</div>
 [![My Skills](https://skillicons.dev/icons?i=py,java,cs,c,rust,powershell,bash,sqlite,docker,kali)](https://skillicons.dev)
 
-### 📚 Transcripts and Certficates 📚
+<div align="center">
+### 📚 Transcripts & Certificates 📚
+</div>
 <a href="https://github.com/JakobKjellberg02/JakobKjellberg02/blob/main/HTB%20Academy%20Student%20Transcript.pdf" target="_blank"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhs6oJRGZG2suzcDhW-iLWdYaMwJw3rllNyQ&s" width="40" height="40" alt="Hack The Box Transcript" /> </a>
 
-
+<div align="center">
 ### 📞 Contact 📞
+</div>
 <div align="left">
   <a href="mailto:jakobzornigkjellberg@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Mail"  />
